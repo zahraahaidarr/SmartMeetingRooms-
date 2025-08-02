@@ -1,0 +1,40 @@
+@MeetingRooms_HostAddress = http://localhost:5295
+
+GET {{MeetingRooms_HostAddress}}/weatherforecast/
+Accept: application/json
+
+### Get all users
+GET https://localhost:7119/api/users
+Accept: application/json
+
+
+### Add a new user
+POST https://localhost:7119/api/users
+Content-Type: application/json
+
+{
+  "name": "Alice",
+  "email": "alice@example.com",
+  "password": "123456",
+  "role": 1,
+  "created_at": "2025-08-02T00:00:00",
+  "phone": "1234567890"
+}
+### Update a user by ID
+PUT https://localhost:7119/api/users/1
+Content-Type: application/json
+
+{
+  "id": 1,
+  "name": "Alice Updated",
+  "email": "alice.updated@example.com",
+  "password": "654321",
+  "role": 1,
+  "created_at": "2025-08-02T00:00:00",
+  "phone": "9876543210"
+}
+
+
+### Delete a user by ID
+DELETE https://localhost:7119/api/users/1
+
